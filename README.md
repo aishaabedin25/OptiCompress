@@ -1,10 +1,10 @@
 # OptiCompress
 
-🎥 Video Presentation: [Watch the Project Demonstration](https://drive.google.com/file/d/1nRfytf_PUlFCLRNuXudRBS4VwUV1B_65/view?usp=sharing)
-
 **Resource-Aware Adaptive Parallel Compression and Scheduling System for Memory-Constrained Environments**
 
-CSE323 — Operating System Design
+🎥 Video Presentation: [Watch the Project Demonstration](https://drive.google.com/file/d/1nRfytf_PUlFCLRNuXudRBS4VwUV1B_65/view?usp=sharing)
+
+
 
 ## 1. Overview
 
