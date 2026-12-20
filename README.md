@@ -296,3 +296,8 @@ Some folders, such as `tests/`, `datasets/`, `output/`, `results/` and `docs/`, 
 ## 15. Technologies
 
 Python, Zstandard, psutil, Tkinter, Matplotlib and pytest. The application runs locally and does not require an AI API, cloud service or database.
+
+
+## Project Video Demo
+
+[Watch the OptiCompress video demonstration](https://drive.google.com/file/d/1nRfytf_PUlFCLRNuXudRBS4VwUV1B_65/view?usp=sharing)
