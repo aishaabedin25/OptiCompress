@@ -1,5 +1,7 @@
 # OptiCompress
 
+🎥 Video Presentation: [Watch the Project Demonstration](https://drive.google.com/file/d/1nRfytf_PUlFCLRNuXudRBS4VwUV1B_65/view?usp=sharing)
+
 **Resource-Aware Adaptive Parallel Compression and Scheduling System for Memory-Constrained Environments**
 
 CSE323 — Operating System Design
@@ -297,7 +299,3 @@ Some folders, such as `tests/`, `datasets/`, `output/`, `results/` and `docs/`, 
 
 Python, Zstandard, psutil, Tkinter, Matplotlib and pytest. The application runs locally and does not require an AI API, cloud service or database.
 
-
-## Project Video Demo
-
-[Watch the OptiCompress video demonstration](https://drive.google.com/file/d/1nRfytf_PUlFCLRNuXudRBS4VwUV1B_65/view?usp=sharing)
